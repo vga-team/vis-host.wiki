@@ -1,0 +1,1 @@
+For plugin interfaces, APIs, and their docs, check [here](https://github.com/vga-team/vis-host/blob/main/src/utils/plugin.ts).
